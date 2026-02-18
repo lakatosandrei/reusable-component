@@ -1,0 +1,44 @@
+{
+  "bookCollection": {
+    "title": "Collection de Livres",
+    "addButton": "Ajouter un Nouveau Livre",
+    "addButtonAriaLabel": "Ajouter un nouveau livre à la collection",
+    "emptyState": "Aucun livre dans la collection pour le moment. Cliquez sur \"Ajouter un Nouveau Livre\" pour commencer !",
+    "listAriaLabel": "Collection de livres"
+  },
+  "bookItem": {
+    "showDescription": "Afficher la Description",
+    "hideDescription": "Masquer la Description",
+    "imageAlt": "Couverture de {{title}}",
+    "imageAltUnavailable": "Couverture du livre non disponible",
+    "descriptionAriaLabel": "Description du livre",
+    "newBookTitle": "Nouveau Livre {{count}}",
+    "newBookDescription": "Ceci est la description du Nouveau Livre {{count}}. Il a été ajouté dynamiquement pour démontrer la capacité du composant à gérer les changements d'état et les nouvelles données."
+  },
+  "language": {
+    "label": "Langue",
+    "ariaLabel": "Sélectionner la langue"
+  },
+  "books": {
+    "theGreatGatsby": {
+      "title": "Gatsby le Magnifique",
+      "description": "Un roman américain classique situé dans l'ère du Jazz, explorant les thèmes de la richesse, de l'amour et du Rêve Américain. Le chef-d'œuvre de F. Scott Fitzgerald suit le mystérieux millionnaire Jay Gatsby et son obsession pour la belle Daisy Buchanan."
+    },
+    "toKillAMockingbird": {
+      "title": "Ne tirez pas sur l'oiseau moqueur",
+      "description": "Le roman lauréat du prix Pulitzer de Harper Lee sur l'injustice raciale et l'innocence de l'enfance dans le Sud américain. L'histoire suit la jeune Scout Finch alors que son père, l'avocat Atticus Finch, défend un homme noir faussement accusé d'un crime."
+    },
+    "1984": {
+      "title": "1984",
+      "description": "Le chef-d'œuvre dystopique de George Orwell dépeignant une société totalitaire sous surveillance constante. Le roman a introduit des concepts comme \"Big Brother\" et \"crime de pensée\", avertissant des dangers de l'autoritarisme et de la manipulation de la vérité."
+    },
+    "prideAndPrejudice": {
+      "title": "Orgueil et Préjugés",
+      "description": "Le roman romantique bien-aimé de Jane Austen suit l'intelligente et vive Elizabeth Bennet alors qu'elle navigue dans les questions de manières, de moralité, d'éducation et de mariage dans la petite noblesse terrienne de l'Angleterre du début du XIXe siècle."
+    },
+    "theCatcherInTheRye": {
+      "title": "L'Attrape-cœurs",
+      "description": "Le roman d'apprentissage emblématique de J.D. Salinger narré par l'adolescent cynique Holden Caulfield. L'histoire capture l'aliénation et la confusion de l'adolescence alors qu'Holden erre dans New York après avoir été expulsé de l'école préparatoire."
+    }
+  }
+}

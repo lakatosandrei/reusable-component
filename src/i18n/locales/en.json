@@ -1,0 +1,44 @@
+{
+  "bookCollection": {
+    "title": "Book Collection",
+    "addButton": "Add New Book",
+    "addButtonAriaLabel": "Add a new book to the collection",
+    "emptyState": "No books in the collection yet. Click \"Add New Book\" to get started!",
+    "listAriaLabel": "Book collection"
+  },
+  "bookItem": {
+    "showDescription": "Show Description",
+    "hideDescription": "Hide Description",
+    "imageAlt": "Cover of {{title}}",
+    "imageAltUnavailable": "Book cover not available",
+    "descriptionAriaLabel": "Book description",
+    "newBookTitle": "New Book {{count}}",
+    "newBookDescription": "This is the description for New Book {{count}}. It was added dynamically to demonstrate the component's ability to handle state changes and new data."
+  },
+  "language": {
+    "label": "Language",
+    "ariaLabel": "Select language"
+  },
+  "books": {
+    "theGreatGatsby": {
+      "title": "The Great Gatsby",
+      "description": "A classic American novel set in the Jazz Age, exploring themes of wealth, love, and the American Dream. F. Scott Fitzgerald's masterpiece follows the mysterious millionaire Jay Gatsby and his obsession with the beautiful Daisy Buchanan."
+    },
+    "toKillAMockingbird": {
+      "title": "To Kill a Mockingbird",
+      "description": "Harper Lee's Pulitzer Prize-winning novel about racial injustice and childhood innocence in the American South. The story follows young Scout Finch as her father, attorney Atticus Finch, defends a Black man falsely accused of a crime."
+    },
+    "1984": {
+      "title": "1984",
+      "description": "George Orwell's dystopian masterpiece depicting a totalitarian society under constant surveillance. The novel introduced concepts like \"Big Brother\" and \"thoughtcrime,\" warning about the dangers of authoritarianism and the manipulation of truth."
+    },
+    "prideAndPrejudice": {
+      "title": "Pride and Prejudice",
+      "description": "Jane Austen's beloved romantic novel follows the intelligent and spirited Elizabeth Bennet as she navigates issues of manners, morality, education, and marriage in the landed gentry of early 19th-century England."
+    },
+    "theCatcherInTheRye": {
+      "title": "The Catcher in the Rye",
+      "description": "J.D. Salinger's iconic coming-of-age novel narrated by the cynical teenager Holden Caulfield. The story captures the alienation and confusion of adolescence as Holden wanders through New York City after being expelled from prep school."
+    }
+  }
+}

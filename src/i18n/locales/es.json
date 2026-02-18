@@ -1,0 +1,44 @@
+{
+  "bookCollection": {
+    "title": "Colección de Libros",
+    "addButton": "Agregar Nuevo Libro",
+    "addButtonAriaLabel": "Agregar un nuevo libro a la colección",
+    "emptyState": "Aún no hay libros en la colección. ¡Haz clic en \"Agregar Nuevo Libro\" para comenzar!",
+    "listAriaLabel": "Colección de libros"
+  },
+  "bookItem": {
+    "showDescription": "Mostrar Descripción",
+    "hideDescription": "Ocultar Descripción",
+    "imageAlt": "Portada de {{title}}",
+    "imageAltUnavailable": "Portada del libro no disponible",
+    "descriptionAriaLabel": "Descripción del libro",
+    "newBookTitle": "Nuevo Libro {{count}}",
+    "newBookDescription": "Esta es la descripción del Nuevo Libro {{count}}. Se agregó dinámicamente para demostrar la capacidad del componente de manejar cambios de estado y nuevos datos."
+  },
+  "language": {
+    "label": "Idioma",
+    "ariaLabel": "Seleccionar idioma"
+  },
+  "books": {
+    "theGreatGatsby": {
+      "title": "El Gran Gatsby",
+      "description": "Una novela estadounidense clásica ambientada en la Era del Jazz, que explora temas de riqueza, amor y el Sueño Americano. La obra maestra de F. Scott Fitzgerald sigue al misterioso millonario Jay Gatsby y su obsesión con la hermosa Daisy Buchanan."
+    },
+    "toKillAMockingbird": {
+      "title": "Matar a un Ruiseñor",
+      "description": "La novela ganadora del Premio Pulitzer de Harper Lee sobre la injusticia racial y la inocencia infantil en el Sur estadounidense. La historia sigue a la joven Scout Finch mientras su padre, el abogado Atticus Finch, defiende a un hombre negro acusado falsamente de un crimen."
+    },
+    "1984": {
+      "title": "1984",
+      "description": "La obra maestra distópica de George Orwell que representa una sociedad totalitaria bajo vigilancia constante. La novela introdujo conceptos como \"Gran Hermano\" y \"crimental\", advirtiendo sobre los peligros del autoritarismo y la manipulación de la verdad."
+    },
+    "prideAndPrejudice": {
+      "title": "Orgullo y Prejuicio",
+      "description": "La amada novela romántica de Jane Austen sigue a la inteligente y vivaz Elizabeth Bennet mientras navega cuestiones de modales, moralidad, educación y matrimonio en la pequeña nobleza de Inglaterra a principios del siglo XIX."
+    },
+    "theCatcherInTheRye": {
+      "title": "El Guardián entre el Centeno",
+      "description": "La icónica novela de iniciación de J.D. Salinger narrada por el adolescente cínico Holden Caulfield. La historia captura la alienación y confusión de la adolescencia mientras Holden deambula por la ciudad de Nueva York después de ser expulsado de la escuela preparatoria."
+    }
+  }
+}
